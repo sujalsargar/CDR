@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 class="mb-4">
+Communication Intelligence Dashboard
+</h1>
+
+<div class="row">
+
+<div class="col-md-3">
+
+<div class="card stat-card">
+
+<div class="card-body">
+
+<h6>Total Calls</h6>
+
+<h2>{{ stats.total_calls }}</h2>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card stat-card">
+
+<div class="card-body">
+
+<h6>Unique Numbers</h6>
+
+<h2>{{ stats.unique_numbers }}</h2>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card stat-card">
+
+<div class="card-body">
+
+<h6>Total Duration</h6>
+
+<h2>{{ stats.total_duration }}</h2>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card stat-card">
+
+<div class="card-body">
+
+<h6>Most Active</h6>
+
+<h6>{{ stats.most_active }}</h6>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card mt-4">
+
+<div class="card-body">
+
+<h4>System Overview</h4>
+
+<p>
+Upload CDR files, search phone numbers,
+analyze communication activity,
+and generate intelligence reports.
+</p>
+
+</div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,32 @@
+# Virtual Environments
+venv/
+env/
+envv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Uploaded Files
+uploads/
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# MySQL Dumps / Backups
+*.sql
+
+# Flask
+instance/
+
+# Logs
+*.log

@@ -1,0 +1,111 @@
+body{
+    margin:0;
+    background:#050b18;
+    color:#e2e8f0;
+    font-family:Segoe UI, sans-serif;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    position:fixed;
+    left:0;
+    top:0;
+
+    background:#0f172a;
+
+    border-right:1px solid #1e293b;
+
+    padding-top:20px;
+}
+
+.logo{
+    color:#00e5ff;
+    font-size:24px;
+    font-weight:bold;
+
+    padding:20px;
+}
+
+.sidebar a{
+    display:block;
+
+    color:#cbd5e1;
+
+    padding:15px 25px;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#1e293b;
+    color:#00e5ff;
+}
+
+.sidebar i{
+    width:25px;
+}
+
+.main-content{
+    margin-left:260px;
+    padding:30px;
+}
+
+.card{
+    background:#0f172a;
+    border:1px solid #22304d;
+    border-radius:15px;
+    color:white;
+}
+
+.stat-card{
+    transition:0.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-5px);
+}
+
+h1,h2,h3,h4,h5,h6{
+    color:#00e5ff;
+}
+
+.table{
+    color:white;
+}
+
+.form-control{
+    background:#111827;
+    border:1px solid #374151;
+    color:white;
+}
+
+.form-control:focus{
+    background:#111827;
+    color:white;
+}
+
+.btn-primary{
+    background:#00e5ff;
+    border:none;
+    color:black;
+}
+
+.btn-primary:hover{
+    background:#00c8e0;
+}
+
+.search-box{
+    background:#0f172a;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #22304d;
+}
+
+.metric{
+    font-size:32px;
+    color:#00e5ff;
+    font-weight:bold;
+}
